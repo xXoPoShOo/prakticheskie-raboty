@@ -1,4 +1,9 @@
-pupils = int(input())
-mandarins = int(input())
-print(mandarins // pupils)
-print(mandarins % pupils)
+n = int(input("Введите кол-во школьников: "))
+k = int(input("Введите кол-во мандаринов: "))
+
+a = k // n
+
+b = k - (a * n)
+
+print("Кол-во мандаринов, доставшиеся каждому школьнику: ", a)
+print("Кол-во мандаринов, оставшихся в корзине: ", b)

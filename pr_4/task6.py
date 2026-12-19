@@ -1,4 +1,7 @@
 import math
-degrees = float(input())
-angle = math.radians(degrees)
-print(math.sin(angle) - math.cos(angle) - math.tan(angle) ** 2)
+x = float(input("Задайте число градусов: "))
+a = math.radians(x)
+
+sincostg = math.sin(x) + math.cos(x) + (math.tan(x) ** 2)
+
+print("итог: ", sincostg)

@@ -1,4 +1,7 @@
-minutes = int(input())
-hours = minutes // 60
-remainder = minutes % 60
-print(f"{minutes} минуты - это {hours} час {remainder} минут.")
+a=int(input("Введите кол-во минут: "))
+
+b = a // 60
+
+c = a - (b * 60)
+
+print(a, "мин - это ", b, "час", c, "минут." )
