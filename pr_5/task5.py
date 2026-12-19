@@ -5,5 +5,6 @@ if amount <= 0 or amount % 100 != 0:
     print("Сумма должна быть положительной и кратной 100.")
 else:
     for denomination in DENOMINATIONS:
-        count, amount = divmod(amount, denomination)
+        count = amount // denomination
+        amount = amount % denomination
         print(f"{denomination} руб.: {count} шт.")
