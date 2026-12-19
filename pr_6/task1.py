@@ -1,5 +1,5 @@
 ﻿temperature = float(input("Температура: "))
-presssure = float(input("Верхнее давление: "))
+pressure = float(input("Верхнее давление: "))
 pulse = float(input("Пульс: "))
 
 if (36 <= temperature <= 37 and 110 <= pressure <= 130
