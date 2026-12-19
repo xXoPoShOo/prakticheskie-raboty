@@ -9,8 +9,15 @@ f = (4, 5, 6)
 g = {"name": "Alice", "age": 30}
 h = {7, 8, 9}
 i = None
-for name, value in zip("abcdefghi", (a, b, c, d, e, f, g, h, i)):
-  print(name, type(value))
+print("a", type(a))
+print("b", type(b))
+print("c", type(c))
+print("d", type(d))
+print("e", type(e))
+print("f", type(f))
+print("g", type(g))
+print("h", type(h))
+print("i", type(i))
 # Задание 2: изменяемость
 my_list = [1, 2, 3]
 print("Список до изменения:", my_list)

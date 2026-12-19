@@ -90,7 +90,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="d6JyO9Dk6jJmtqDrKdX3" name="Страница-2">
-    <mxGraphModel dx="2054" dy="1120" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1926" dy="1218" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -199,7 +199,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="CFeW9xPG6GIgnxIFWP-O" name="Страница-3">
-    <mxGraphModel dx="2054" dy="1120" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -328,7 +328,7 @@
           </mxCell>
         </UserObject>
         <UserObject label="" mermaidId="e:H-&gt;D#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=0.72;exitY=0.01;entryX=0.5;entryY=1;strokeWidth=2;targetPerimeterSpacing=4;" mermaidBaseValue="" id="amrHFin-WSOd-Rzt9hgU-20">
-          <mxCell edge="1" parent="amrHFin-WSOd-Rzt9hgU-1" source="amrHFin-WSOd-Rzt9hgU-9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=0.72;exitY=0.01;entryX=0.5;entryY=1;strokeWidth=2;targetPerimeterSpacing=4;" target="amrHFin-WSOd-Rzt9hgU-5">
+          <mxCell edge="1" parent="amrHFin-WSOd-Rzt9hgU-1" source="amrHFin-WSOd-Rzt9hgU-9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0.5;entryY=1;strokeWidth=2;targetPerimeterSpacing=4;" target="amrHFin-WSOd-Rzt9hgU-5">
             <mxGeometry relative="1" as="geometry">
               <Array as="points">
                 <mxPoint x="235" y="1036" />
@@ -363,7 +363,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="ldk-u2c-DxrvK-wqlq2X" name="Страница-4">
-    <mxGraphModel dx="2054" dy="1120" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1926" dy="1218" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -442,15 +442,8 @@
           </mxCell>
         </UserObject>
         <UserObject label="" mermaidId="e:E-&gt;C#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=0.64;exitY=0;entryX=0.5;entryY=1;strokeWidth=2;targetPerimeterSpacing=4;" mermaidBaseValue="" id="GRt49qpagNloLOZUSjDg-13">
-          <mxCell edge="1" parent="GRt49qpagNloLOZUSjDg-1" source="GRt49qpagNloLOZUSjDg-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=0.64;exitY=0;entryX=0.5;entryY=1;strokeWidth=2;targetPerimeterSpacing=4;" target="GRt49qpagNloLOZUSjDg-4">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="176" y="596" />
-                <mxPoint x="204" y="596" />
-                <mxPoint x="204" y="553" />
-                <mxPoint x="204" y="480" />
-              </Array>
-            </mxGeometry>
+          <mxCell edge="1" parent="GRt49qpagNloLOZUSjDg-1" source="GRt49qpagNloLOZUSjDg-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0.5;entryY=1;strokeWidth=2;targetPerimeterSpacing=4;" target="GRt49qpagNloLOZUSjDg-4">
+            <mxGeometry relative="1" as="geometry" />
           </mxCell>
         </UserObject>
         <UserObject label="Да" mermaidId="e:C-&gt;F#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=16;labelBackgroundColor=#cccccc;fontFamily=Recursive;fontColor=#28253D;exitX=0.72;exitY=1;entryX=0.5;entryY=0.01;strokeWidth=2;targetPerimeterSpacing=4;" mermaidBaseValue="Да" id="GRt49qpagNloLOZUSjDg-14">
@@ -661,7 +654,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="CzTPOWf9QuWOC1xVZCJ6" name="Страница-7">
-    <mxGraphModel dx="2054" dy="1120" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1926" dy="1218" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -778,18 +771,8 @@
           </mxCell>
         </UserObject>
         <UserObject label="" mermaidId="e:G-&gt;C#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=0.72;exitY=0;entryX=0.5;entryY=1;strokeWidth=2;targetPerimeterSpacing=4;" mermaidBaseValue="" id="E7BE-IdEP_Ms5K2g0uRV-18">
-          <mxCell edge="1" parent="E7BE-IdEP_Ms5K2g0uRV-1" source="E7BE-IdEP_Ms5K2g0uRV-8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=0.72;exitY=0;entryX=0.5;entryY=1;strokeWidth=2;targetPerimeterSpacing=4;" target="E7BE-IdEP_Ms5K2g0uRV-4">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="235" y="960" />
-                <mxPoint x="278" y="960" />
-                <mxPoint x="278" y="917" />
-                <mxPoint x="278" y="844" />
-                <mxPoint x="278" y="690" />
-                <mxPoint x="278" y="528" />
-                <mxPoint x="278" y="459" />
-              </Array>
-            </mxGeometry>
+          <mxCell edge="1" parent="E7BE-IdEP_Ms5K2g0uRV-1" source="E7BE-IdEP_Ms5K2g0uRV-8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0.5;entryY=1;strokeWidth=2;targetPerimeterSpacing=4;" target="E7BE-IdEP_Ms5K2g0uRV-4">
+            <mxGeometry relative="1" as="geometry" />
           </mxCell>
         </UserObject>
         <UserObject label="Нет" mermaidId="e:C-&gt;H#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=16;labelBackgroundColor=#cccccc;fontFamily=Recursive;fontColor=#28253D;exitX=0.73;exitY=1;entryX=0.5;entryY=0;strokeWidth=2;targetPerimeterSpacing=4;" mermaidBaseValue="Нет" id="E7BE-IdEP_Ms5K2g0uRV-19">
@@ -813,7 +796,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="WvQADjlcdPH-qL-Mg8sC" name="Страница-8">
-    <mxGraphModel dx="2054" dy="1120" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1926" dy="1218" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -854,12 +837,12 @@
         </UserObject>
         <UserObject label="Вывод day" mermaidId="n:G" mermaidBaseStyle="html=1;shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;size=18.125;strokeWidth=2;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Вывод day" id="4_qHrop_Y8RPDDaYgaVc-8">
           <mxCell parent="4_qHrop_Y8RPDDaYgaVc-1" style="html=1;shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;size=18.125;strokeWidth=2;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
-            <mxGeometry height="36" width="186" x="223" y="535" as="geometry" />
+            <mxGeometry height="36" width="186" x="330" y="535" as="geometry" />
           </mxCell>
         </UserObject>
         <UserObject label="Конец" mermaidId="n:H" mermaidBaseStyle="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Конец" id="4_qHrop_Y8RPDDaYgaVc-9">
           <mxCell parent="4_qHrop_Y8RPDDaYgaVc-1" style="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
-            <mxGeometry height="45" width="171" x="231" y="616" as="geometry" />
+            <mxGeometry height="45" width="171" x="338" y="616" as="geometry" />
           </mxCell>
         </UserObject>
         <UserObject label="" mermaidId="e:A-&gt;B#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeWidth=2;targetPerimeterSpacing=4;" mermaidBaseValue="" id="4_qHrop_Y8RPDDaYgaVc-10">
@@ -904,16 +887,8 @@
           </mxCell>
         </UserObject>
         <UserObject label="" mermaidId="e:F-&gt;C#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=0.64;exitY=0.01;entryX=0.5;entryY=1;strokeWidth=2;targetPerimeterSpacing=4;" mermaidBaseValue="" id="4_qHrop_Y8RPDDaYgaVc-15">
-          <mxCell edge="1" parent="4_qHrop_Y8RPDDaYgaVc-1" source="4_qHrop_Y8RPDDaYgaVc-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=0.64;exitY=0.01;entryX=0.5;entryY=1;strokeWidth=2;targetPerimeterSpacing=4;" target="4_qHrop_Y8RPDDaYgaVc-4">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="176" y="681" />
-                <mxPoint x="202" y="681" />
-                <mxPoint x="202" y="639" />
-                <mxPoint x="202" y="553" />
-                <mxPoint x="202" y="480" />
-              </Array>
-            </mxGeometry>
+          <mxCell edge="1" parent="4_qHrop_Y8RPDDaYgaVc-1" source="4_qHrop_Y8RPDDaYgaVc-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0.5;entryY=1;strokeWidth=2;targetPerimeterSpacing=4;" target="4_qHrop_Y8RPDDaYgaVc-4">
+            <mxGeometry relative="1" as="geometry" />
           </mxCell>
         </UserObject>
         <UserObject label="Нет" mermaidId="e:C-&gt;G#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=16;labelBackgroundColor=#cccccc;fontFamily=Recursive;fontColor=#28253D;exitX=0.73;exitY=1;entryX=0.5;entryY=0.01;strokeWidth=2;targetPerimeterSpacing=4;" mermaidBaseValue="Нет" id="4_qHrop_Y8RPDDaYgaVc-16">
@@ -937,7 +912,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="IBxeJRuiottAhTdo1Zwx" name="Страница-9">
-    <mxGraphModel dx="2054" dy="1120" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1926" dy="1218" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -973,7 +948,7 @@
         </UserObject>
         <UserObject label="Конец" mermaidId="n:F" mermaidBaseStyle="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Конец" id="3kPpyy96yW1Qpp99VK7j-7">
           <mxCell parent="3kPpyy96yW1Qpp99VK7j-1" style="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
-            <mxGeometry height="45" width="171" x="257" y="510" as="geometry" />
+            <mxGeometry height="45" width="171" x="380" y="509.5" as="geometry" />
           </mxCell>
         </UserObject>
         <UserObject label="" mermaidId="e:A-&gt;B#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0.01;strokeWidth=2;targetPerimeterSpacing=4;" mermaidBaseValue="" id="3kPpyy96yW1Qpp99VK7j-8">
@@ -1011,15 +986,8 @@
           </mxCell>
         </UserObject>
         <UserObject label="" mermaidId="e:E-&gt;C#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=0.64;exitY=0;entryX=0.5;entryY=1;strokeWidth=2;targetPerimeterSpacing=4;" mermaidBaseValue="" id="3kPpyy96yW1Qpp99VK7j-12">
-          <mxCell edge="1" parent="3kPpyy96yW1Qpp99VK7j-1" source="3kPpyy96yW1Qpp99VK7j-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=0.64;exitY=0;entryX=0.5;entryY=1;strokeWidth=2;targetPerimeterSpacing=4;" target="3kPpyy96yW1Qpp99VK7j-4">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="202" y="575" />
-                <mxPoint x="236" y="575" />
-                <mxPoint x="236" y="532" />
-                <mxPoint x="236" y="459" />
-              </Array>
-            </mxGeometry>
+          <mxCell edge="1" parent="3kPpyy96yW1Qpp99VK7j-1" source="3kPpyy96yW1Qpp99VK7j-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0.5;entryY=1;strokeWidth=2;targetPerimeterSpacing=4;" target="3kPpyy96yW1Qpp99VK7j-4">
+            <mxGeometry relative="1" as="geometry" />
           </mxCell>
         </UserObject>
         <UserObject label="Нет" mermaidId="e:C-&gt;F#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=16;labelBackgroundColor=#cccccc;fontFamily=Recursive;fontColor=#28253D;exitX=0.73;exitY=1;entryX=0.5;entryY=0;strokeWidth=2;targetPerimeterSpacing=4;" mermaidBaseValue="Нет" id="3kPpyy96yW1Qpp99VK7j-13">
@@ -1036,7 +1004,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="T37SVlWKvIa6mxLimQ5t" name="Страница-10">
-    <mxGraphModel dx="2054" dy="1120" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1926" dy="1218" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1112,14 +1080,8 @@
           </mxCell>
         </UserObject>
         <UserObject label="" mermaidId="e:E-&gt;D#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=0.64;exitY=0;entryX=0.5;entryY=1;strokeWidth=2;targetPerimeterSpacing=4;" mermaidBaseValue="" id="6qAQwf0h1Ktf9SD_iex4-13">
-          <mxCell edge="1" parent="6qAQwf0h1Ktf9SD_iex4-1" source="6qAQwf0h1Ktf9SD_iex4-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=0.64;exitY=0;entryX=0.5;entryY=1;strokeWidth=2;targetPerimeterSpacing=4;" target="6qAQwf0h1Ktf9SD_iex4-5">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="130" y="535" />
-                <mxPoint x="130" y="505" />
-                <mxPoint x="134" y="505" />
-              </Array>
-            </mxGeometry>
+          <mxCell edge="1" parent="6qAQwf0h1Ktf9SD_iex4-1" source="6qAQwf0h1Ktf9SD_iex4-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0.5;entryY=1;strokeWidth=2;targetPerimeterSpacing=4;" target="6qAQwf0h1Ktf9SD_iex4-5">
+            <mxGeometry relative="1" as="geometry" />
           </mxCell>
         </UserObject>
         <UserObject label="Нет" mermaidId="e:D-&gt;F#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=block;endSize=8;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;fontSize=16;labelBackgroundColor=#cccccc;fontFamily=Recursive;fontColor=#28253D;exitX=0.73;exitY=1;entryX=0.5;entryY=0.01;strokeWidth=2;targetPerimeterSpacing=4;" mermaidBaseValue="Нет" id="6qAQwf0h1Ktf9SD_iex4-14">
